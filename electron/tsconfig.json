@@ -4,7 +4,8 @@
     "module": "commonjs",
     "sourceMap": true,
     "outDir": "../build",
-    "rootDir": "../"
+    "rootDir": "../",
+    "skipLibCheck": true
   },
   "include": ["*"]
 }
